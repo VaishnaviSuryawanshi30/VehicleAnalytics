@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+cookies.txt
+frontend/node_modules/
+frontend/dist/
+videos/*.mp4
+mediamtx.exe
+mediamtx_v1.22.0_windows_amd64/
+*.log
